@@ -3,9 +3,9 @@ Welcome to the stm32L4_Eve_example wiki!
 
 ### Hardware platform: 
 
-    MCU Board: [STM32L476 Discovery Board](http://www.st.com/en/evaluation-tools/32l476gdiscovery.html)
+MCU Board: [STM32L476 Discovery Board](http://www.st.com/en/evaluation-tools/32l476gdiscovery.html)
 
-    EVE Board: [ME813A-WH50C](www.ftdichip.com/Support/Documents/DataSheets/.../DS_ME813A-WH50C.pdf)
+EVE Board: [ME813A-WH50C](www.ftdichip.com/Support/Documents/DataSheets/.../DS_ME813A-WH50C.pdf)
 #### Communication: 
        o	EVE CS#  ----  MCU PE8  (GPIO)
        o	EVE SCK  ---   MCU PE13 (SPI1)
@@ -17,7 +17,7 @@ Welcome to the stm32L4_Eve_example wiki!
       MCU Board supply 5v to EVE board
 
 
-### Software setup: 
+### Software requirement: 
 
 #### MCU Tool Chain: [Atollic TrueSTUDIO® for ARM®]( http://www.atollic.com)  free version
 
