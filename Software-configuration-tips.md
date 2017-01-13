@@ -10,12 +10,14 @@ In SPI Write transaction,  the first sent byte is LSB too.
 
 Here is the code: 
 
-`	hspi1.Instance = SPI1;
-	hspi1.Init.Mode = SPI_MODE_MASTER;
-	hspi1.Init.Direction = SPI_DIRECTION_2LINES; //Full duplex
-	hspi1.Init.DataSize = SPI_DATASIZE_8BIT;
+hspi1.Instance = SPI1;   
+  
+	hspi1.Init.Mode = SPI_MODE_MASTER;     
 
-	hspi1.Init.CLKPolarity = SPI_POLARITY_LOW; //SPI mode 0
+	hspi1.Init.Direction = SPI_DIRECTION_2LINES; //Full duplex    
+	hspi1.Init.DataSize = SPI_DATASIZE_8BIT;`  
+
+	`hspi1.Init.CLKPolarity = SPI_POLARITY_LOW; //SPI mode 0
 	hspi1.Init.CLKPhase = SPI_PHASE_1EDGE;//SPI mode 0
 
 	hspi1.Init.NSS = SPI_NSS_SOFT;
